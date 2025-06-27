@@ -53,7 +53,6 @@
 </li>
 </ol>
 <p dir="ltr"><span>Many carriers offer GPS tracking or regular status updates. Check before booking.</span></p>
-<p><strong>&nbsp;</strong></p>
 <ol start="6">
 <li dir="ltr">
 <h3 dir="ltr"><strong>Do I need to drain fluids before motorcycle shipping?</strong></h3>
